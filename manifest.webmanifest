@@ -1,0 +1,9 @@
+{
+  "name": "VOLT VPN Demo",
+  "short_name": "VOLT VPN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090d0d",
+  "theme_color": "#090d0d",
+  "description": "Демонстрационный интерфейс VOLT VPN"
+}
